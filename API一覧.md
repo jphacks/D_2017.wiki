@@ -16,8 +16,8 @@ GET
 * offset : 開始件数
 * count : 取得件数
 ### 備考
-自身の体温を取得できるAPI
-日時が新しい順に取得できる
+* 自身の体温を取得できるAPI
+* 日時が新しい順に取得できる
 
 ## 検温登録
 ### URI
@@ -26,6 +26,8 @@ GET
 POST
 ### body
 * body_temperature : ユーザの体温
+## 備考
+* 成功時 201
 
 ## 部屋一覧
 ### URI
@@ -42,6 +44,33 @@ GET
 POST
 ### body
 * name : ルーム名
+* limit_number : 最大収容人数
+* limit_body_temperature : 許可する最大体温
+### 備考
+* 成功時 201
+
+## 部屋情報更新
+### URI
+/rooms/${id}
+### パスパラメータ
+* id : roomId
+### body
+* name : ルーム名
+* limit_number : 最大収容人数
+* limit_body_temperature : 許可する最大体温
+### 備考
+* 今回は更新しないデータはもとのデータが飛んでくる設計
+* 成功時 204
+
+## 申請許可済みメンバー一覧
+### URI
+/rooms/${id}/members
+### Method
+GET
+### パスパラメータ
+* id : roomId
+### 備考
+部屋に対して管理権限を持つ人しかアクセスできない
 
 ## 入室権限申請
 ### URI
@@ -51,7 +80,8 @@ POST
 ### パスパラメータ
 * id : roomId
 ### 備考
-マジックリンクもアプリ側で別途実装(Deep Linkっていうらしい)
+* マジックリンクもアプリ側で別途実装(Deep Linkっていうらしい)
+* 成功時 201
 
 ## 入室権限申請許可
 ### URI
@@ -64,7 +94,15 @@ POST
 ### body
 * is_permited : 許可ならtrue, 拒否はfalse
 ### 備考
-マジックリンクもアプリ側で別途実装(Deep Linkっていうらしい)
+* 成功時 201
+
+## 入室しているメンバー一覧
+### URI
+/rooms/${id}/members/entered
+### Method
+GET
+### パスパラメータ
+* id : roomId
 
 ## 入室リクエスト
 ### URI
@@ -76,6 +114,7 @@ POST
 ### 備考
 * この時に体温、入室権限を確認
 * 時間を記録
+* 成功時 201
 
 ## 退室リクエスト
 ### URI
@@ -86,3 +125,4 @@ POST
 * id : roomId
 ### 備考
 * 時間を記録
+* 成功時 201
