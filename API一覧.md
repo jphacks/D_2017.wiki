@@ -52,6 +52,8 @@ POST
 ## 部屋情報更新
 ### URI
 /rooms/${id}
+### Method
+PUT
 ### パスパラメータ
 * id : roomId
 ### body
