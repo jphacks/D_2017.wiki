@@ -26,7 +26,7 @@ GET
 POST
 ### body
 * body_temperature : ユーザの体温
-## 備考
+### 備考
 * 成功時 201
 
 ## 部屋一覧
