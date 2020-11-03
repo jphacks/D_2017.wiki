@@ -7,7 +7,7 @@ POST
 ### body
 * IDm : カードの識別番号
 
-## 検温取得
+## 検温ログ取得
 ### URI
 /temperature/body
 ### Method
@@ -19,7 +19,7 @@ GET
 * 自身の体温を取得できるAPI
 * 日時が新しい順に取得できる
 
-## 検温登録
+## 体温測定結果登録
 ### URI
 /temperature/body
 ### Method
@@ -45,7 +45,7 @@ POST
 ### body
 * name : ルーム名
 * limit_number : 最大収容人数
-* limit_body_temperature : 許可する最大体温
+* limit_body_temperature : 許可する最高体温
 ### 備考
 * 成功時 201
 
@@ -59,7 +59,7 @@ PUT
 ### body
 * name : ルーム名
 * limit_number : 最大収容人数
-* limit_body_temperature : 許可する最大体温
+* limit_body_temperature : 許可する最高体温
 * allow_shortage : 過去2週間の検温データ欠損を許容するか
 ### 備考
 * 今回は更新しないデータはもとのデータが飛んでくる設計
