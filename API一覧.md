@@ -106,26 +106,3 @@ POST
 GET
 ### パスパラメータ
 * id : roomId
-
-## 入室リクエスト
-### URI
-/rooms/${id}/members/enter
-### Method
-POST
-### パスパラメータ
-* id : roomId
-### 備考
-* この時に体温、入室権限を確認
-* 時間を記録
-* 成功時 201
-
-## 退室リクエスト
-### URI
-/rooms/${id}/members/leave
-### Method
-POST
-### パスパラメータ
-* id : roomId
-### 備考
-* 時間を記録
-* 成功時 201
