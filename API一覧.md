@@ -46,7 +46,7 @@ POST
 * name : ルーム名
 * limit_number : 最大収容人数
 * limit_body_temperature : 許可する最高体温
-* allow_shortage : 過去2週間の検温データ欠損を許容するか
+* allow_missing : 過去2週間の検温データ欠損を許容するか
 ### 備考
 * 成功時 201
 
@@ -61,7 +61,7 @@ PUT
 * name : ルーム名
 * limit_number : 最大収容人数
 * limit_body_temperature : 許可する最高体温
-* allow_shortage : 過去2週間の検温データ欠損を許容するか
+* allow_missing : 過去2週間の検温データ欠損を許容するか
 ### 備考
 * 今回は更新しないデータはもとのデータが飛んでくる設計
 * 成功時 204
