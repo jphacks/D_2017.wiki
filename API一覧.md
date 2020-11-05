@@ -126,7 +126,7 @@ GET
 
 ## 入室しているメンバー一覧
 ### URI
-/rooms/${id}/members/entered
+/rooms/${id}/members/entering
 ### Method
 GET
 ### パスパラメータ
