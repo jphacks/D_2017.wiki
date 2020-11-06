@@ -40,6 +40,7 @@ GET
 POST
 ### body
 * body_temperature : ユーザの体温
+* mac_address : リーダー機器のMAC
 ### 備考
 * 成功時 201
 
